@@ -1,0 +1,9 @@
+# Exported transcripts — NEVER commit private conversations
+conversation_*.md
+rozmowa_*.md
+*.transcript.md
+
+# System
+Thumbs.db
+desktop.ini
+.DS_Store
